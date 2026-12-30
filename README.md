@@ -1,5 +1,7 @@
 # README #
 
+> **This repository is archived.** The scripts now live in [Think-Cube/elasticsearch-scripts](https://github.com/Think-Cube/elasticsearch-scripts), updated for Elasticsearch 9.x: index lifecycle management, snapshot backup and restore, and index management.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Few scripts to Elasticsearch Index Management
